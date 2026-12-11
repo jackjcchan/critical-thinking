@@ -1,0 +1,17 @@
+extends: default
+configuration:
+  pageTitle: 批判性思維學習筆記
+  locale: zh-TW
+  baseUrl: jackjcchan.github.io/critical-thinking
+  publishAssets: referenced
+  analytics: null
+  theme:
+    typography:
+      header: Noto Sans TC
+      body: Noto Sans TC
+      code: IBM Plex Mono
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/cname"
+    enabled: false
